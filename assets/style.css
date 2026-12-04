@@ -166,7 +166,7 @@ h2{font-size:clamp(32px,4.6vw,58px);line-height:1.05;letter-spacing:-.02em;margi
 @media (max-width:900px){.orbit-stage{max-width:min(400px,calc(100% - 110px));order:-1;margin-block:24px}.orbit .pill span{font-size:12px;padding:7px 11px}}
 
 /* ---------- marquee ---------- */
-.marquee{border-block:1px solid var(--line);background:var(--gold);color:var(--on-gold);overflow:hidden;transform:rotate(-1.5deg);margin:40px -20px}
+.marquee{border-block:1px solid var(--line);background:var(--gold);color:var(--on-gold);overflow:hidden;margin:40px 0}
 .marquee .track{display:flex;width:max-content;animation:scroll 28s linear infinite;padding:14px 0}
 .marquee span{font-weight:700;font-size:clamp(18px,2.4vw,28px);white-space:nowrap;padding:0 26px;display:flex;align-items:center;gap:26px}
 .marquee span i{font-style:normal;display:inline-block;animation:spin 6s linear infinite}
@@ -465,7 +465,7 @@ nav.site .wrap{height:72px}
 .social svg,.fc svg{width:20px;height:20px;flex:none;fill:none;stroke:var(--accent);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 .fc{gap:12px!important}
 .copy{justify-content:center}
-.marquee{margin:90px -20px 0}
+.marquee{margin:90px 0 0}
 footer.site{margin-top:0;border-top:0;padding-top:70px}
 
 /* learning-area photo cards */
