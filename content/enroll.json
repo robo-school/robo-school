@@ -1,0 +1,187 @@
+{
+  "hero": {
+    "title": {
+      "en": "Hands-on STEM projects where children design, code, build, and take their creations *home!*",
+      "pl": "Praktyczne projekty STEM, w których dzieci projektują, programują, budują i zabierają swoje dzieła *do domu!*"
+    },
+    "slides": [
+      {
+        "image": "/images/project-1.png"
+      },
+      {
+        "image": "/images/project-2.png"
+      },
+      {
+        "image": "/images/project-3.jpg"
+      },
+      {
+        "image": "/images/project-4.jpg"
+      },
+      {
+        "image": "/images/project-5.jpg"
+      }
+    ]
+  },
+  "plans": [
+    {
+      "name": {
+        "en": "Intensive STEM Program",
+        "pl": "Intensywny program STEM"
+      },
+      "days": {
+        "en": "2 days per week",
+        "pl": "2 dni w tygodniu"
+      },
+      "price": "1,200",
+      "highlight": true,
+      "features": [
+        {
+          "emoji": "⏱",
+          "text": {
+            "en": "90 minutes per session (2 × 45 min)",
+            "pl": "90 minut na zajęcia (2 × 45 min)"
+          }
+        },
+        {
+          "emoji": "👨‍🏫",
+          "text": {
+            "en": "Max. 8 Students",
+            "pl": "Maks. 8 uczniów"
+          }
+        },
+        {
+          "emoji": "🛠",
+          "text": {
+            "en": "Hands-on Projects",
+            "pl": "Praktyczne projekty"
+          }
+        },
+        {
+          "emoji": "🏆",
+          "text": {
+            "en": "Project Certificates",
+            "pl": "Certyfikaty za projekty"
+          }
+        }
+      ]
+    },
+    {
+      "name": {
+        "en": "Weekly STEM Program",
+        "pl": "Cotygodniowy program STEM"
+      },
+      "days": {
+        "en": "1 day per week",
+        "pl": "1 dzień w tygodniu"
+      },
+      "price": "600",
+      "highlight": false,
+      "features": [
+        {
+          "emoji": "⏱",
+          "text": {
+            "en": "90 minutes per session (2 × 45 min)",
+            "pl": "90 minut na zajęcia (2 × 45 min)"
+          }
+        },
+        {
+          "emoji": "👨‍🏫",
+          "text": {
+            "en": "Max. 8 Students",
+            "pl": "Maks. 8 uczniów"
+          }
+        },
+        {
+          "emoji": "🛠",
+          "text": {
+            "en": "Hands-on Projects",
+            "pl": "Praktyczne projekty"
+          }
+        },
+        {
+          "emoji": "🏆",
+          "text": {
+            "en": "Project Certificates",
+            "pl": "Certyfikaty za projekty"
+          }
+        }
+      ]
+    }
+  ],
+  "schedule": {
+    "title": {
+      "en": "Class Schedule",
+      "pl": "Plan zajęć"
+    },
+    "groups": [
+      {
+        "name": {
+          "en": "Intensive Program",
+          "pl": "Program intensywny"
+        },
+        "short": {
+          "en": "Intensive",
+          "pl": "Intensywny"
+        },
+        "color": "gold",
+        "entries": [
+          {
+            "days": [
+              "Monday",
+              "Thursday"
+            ],
+            "time": "17:30–19:00"
+          },
+          {
+            "days": [
+              "Tuesday",
+              "Friday"
+            ],
+            "time": "17:30–19:00"
+          }
+        ]
+      },
+      {
+        "name": {
+          "en": "Weekly Program",
+          "pl": "Program cotygodniowy"
+        },
+        "short": {
+          "en": "Weekly",
+          "pl": "Cotygodniowy"
+        },
+        "color": "cyan",
+        "entries": [
+          {
+            "days": [
+              "Wednesday"
+            ],
+            "time": "17:30–19:00"
+          },
+          {
+            "days": [
+              "Saturday"
+            ],
+            "time": "10:30–12:00"
+          },
+          {
+            "days": [
+              "Saturday"
+            ],
+            "time": "12:30–14:00"
+          }
+        ]
+      }
+    ]
+  },
+  "cta": {
+    "title": {
+      "en": "Ready to Start!",
+      "pl": "Gotowi do startu!"
+    },
+    "text": {
+      "en": "Let your child discover the exciting world of robotics, coding, and innovation through hands-on STEM project.",
+      "pl": "Pozwól swojemu dziecku odkryć fascynujący świat robotyki, programowania i innowacji dzięki praktycznym projektom STEM."
+    }
+  }
+}

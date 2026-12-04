@@ -1,0 +1,7 @@
+dist/
+node_modules/
+.DS_Store
+Robo-School-preview.html
+robo-school-site/
+robo-school-site.zip
+.claude/

@@ -1,0 +1,34 @@
+<svg id="robot" viewBox="0 0 400 420" aria-label="Animated Robo School robot — Learn. Build. Innovate.">
+        <defs>
+          <linearGradient id="body" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2a5e"/><stop offset="1" stop-color="#111a3f"/></linearGradient>
+          <linearGradient id="visor" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#03061a"/><stop offset="1" stop-color="#0b1440"/></linearGradient>
+        </defs>
+        <line x1="200" y1="62" x2="200" y2="28" stroke="#3a4a8a" stroke-width="6" stroke-linecap="round"/>
+        <circle class="antenna" cx="200" cy="22" r="11" fill="#f5b81c"/>
+        <rect x="100" y="60" width="200" height="150" rx="44" fill="url(#body)" stroke="#2d3c7a" stroke-width="3"/>
+        <rect x="86" y="112" width="18" height="46" rx="8" fill="#f5b81c"/><rect x="296" y="112" width="18" height="46" rx="8" fill="#f5b81c"/>
+        <rect x="122" y="88" width="156" height="96" rx="32" fill="url(#visor)" stroke="#3ee6ff" stroke-opacity=".35" stroke-width="2"/>
+        <g><circle cx="168" cy="134" r="17" fill="#3ee6ff" opacity=".18"/><circle class="pupil" cx="168" cy="134" r="10" fill="#3ee6ff"/></g>
+        <g><circle cx="232" cy="134" r="17" fill="#3ee6ff" opacity=".18"/><circle class="pupil" cx="232" cy="134" r="10" fill="#3ee6ff"/></g>
+        <rect class="eye-lid" x="140" y="112" width="120" height="44" fill="#060b26"/>
+        <path d="M178 164 Q200 176 222 164" stroke="#3ee6ff" stroke-width="4" fill="none" stroke-linecap="round"/>
+        <rect x="178" y="208" width="44" height="18" fill="#2d3c7a"/>
+        <rect x="118" y="224" width="164" height="132" rx="30" fill="url(#body)" stroke="#2d3c7a" stroke-width="3"/>
+        <rect x="146" y="250" width="108" height="56" rx="12" fill="#060b26" stroke="#2d3c7a"/>
+        <g fill="#f5b81c">
+          <rect class="bar" x="158" y="262" width="10" height="34" rx="3"/><rect class="bar" x="176" y="262" width="10" height="34" rx="3"/>
+          <rect class="bar" x="194" y="262" width="10" height="34" rx="3" fill="#3ee6ff"/><rect class="bar" x="212" y="262" width="10" height="34" rx="3"/>
+          <rect class="bar" x="230" y="262" width="10" height="34" rx="3"/>
+        </g>
+        <circle cx="166" cy="328" r="7" fill="#4dff9a"/><circle cx="188" cy="328" r="7" fill="#ff5ca8"/>
+        <rect x="210" y="322" width="44" height="12" rx="6" fill="#2d3c7a"/>
+        <g><rect x="74" y="240" width="40" height="22" rx="11" fill="#2d3c7a"/>
+          <rect x="62" y="246" width="22" height="80" rx="11" fill="url(#body)" stroke="#2d3c7a" stroke-width="3"/>
+          <circle cx="73" cy="334" r="15" fill="#f5b81c"/></g>
+        <g class="arm-r"><rect x="286" y="240" width="40" height="22" rx="11" fill="#2d3c7a"/>
+          <rect x="316" y="170" width="22" height="84" rx="11" fill="url(#body)" stroke="#2d3c7a" stroke-width="3"/>
+          <circle cx="327" cy="164" r="15" fill="#f5b81c"/></g>
+        <rect x="140" y="354" width="40" height="30" rx="8" fill="#2d3c7a"/><rect x="220" y="354" width="40" height="30" rx="8" fill="#2d3c7a"/>
+        <rect x="120" y="380" width="80" height="28" rx="14" fill="#0b1235" stroke="#f5b81c" stroke-width="3"/>
+        <rect x="200" y="380" width="80" height="28" rx="14" fill="#0b1235" stroke="#f5b81c" stroke-width="3"/>
+      </svg>

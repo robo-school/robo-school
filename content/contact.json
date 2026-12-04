@@ -1,0 +1,23 @@
+{
+  "hero": {
+    "title": {
+      "en": "Let's Build the *Future* Together",
+      "pl": "Budujmy *przyszłość* razem"
+    },
+    "lead": {
+      "en": "Whether you have questions about our STEM courses or are ready to enroll your child, we'd love to hear from you.",
+      "pl": "Niezależnie od tego, czy masz pytania o nasze kursy STEM, czy chcesz zapisać swoje dziecko — chętnie się z Tobą skontaktujemy."
+    },
+    "image": "/images/contact-hero.jpg"
+  },
+  "touch": {
+    "title": {
+      "en": "Get in Touch",
+      "pl": "Skontaktuj się z nami"
+    },
+    "question": {
+      "en": "Have a question or ready to enroll? We're here to help.",
+      "pl": "Masz pytanie lub chcesz zapisać dziecko? Jesteśmy tu, aby pomóc."
+    }
+  }
+}

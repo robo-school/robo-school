@@ -1,0 +1,97 @@
+{
+  "hero": {
+    "title": {
+      "en": "Discover Our *STEM* Programs",
+      "pl": "Poznaj nasze programy *STEM*"
+    },
+    "lead": {
+      "en": "Explore a comprehensive STEM journey where children learn coding, AI, robotics, electronics, 3D design and innovation through real hands-on projects. Each module is connected, helping students build practical skills, confidence and creative problem-solving step by step.",
+      "pl": "Odkryj kompleksową ścieżkę STEM, na której dzieci uczą się programowania, AI, robotyki, elektroniki, projektowania 3D i innowacji poprzez prawdziwe, praktyczne projekty. Każdy moduł jest powiązany z kolejnym, pomagając uczniom krok po kroku rozwijać praktyczne umiejętności, pewność siebie i kreatywne rozwiązywanie problemów."
+    }
+  },
+  "steps": {
+    "title": {
+      "en": "How Our Program Works",
+      "pl": "Jak działa nasz program"
+    },
+    "items": [
+      {
+        "title": {
+          "en": "Explore",
+          "pl": "Odkrywaj"
+        },
+        "text": {
+          "en": "Students discover coding, design, electronics and robotics through guided hands-on activities.",
+          "pl": "Uczniowie poznają programowanie, projektowanie, elektronikę i robotykę podczas praktycznych zajęć z instruktorem."
+        },
+        "image": "/images/step-1.jpg"
+      },
+      {
+        "title": {
+          "en": "Build",
+          "pl": "Buduj"
+        },
+        "text": {
+          "en": "Students create real models, circuits, robots and smart systems step by step.",
+          "pl": "Uczniowie krok po kroku tworzą prawdziwe modele, obwody, roboty i inteligentne systemy."
+        },
+        "image": "/images/step-2.jpg"
+      },
+      {
+        "title": {
+          "en": "Improve",
+          "pl": "Ulepszaj"
+        },
+        "text": {
+          "en": "Students test their ideas, solve problems and improve their projects through feedback.",
+          "pl": "Uczniowie testują swoje pomysły, rozwiązują problemy i ulepszają projekty na podstawie informacji zwrotnej."
+        },
+        "image": "/images/step-3.jpg"
+      },
+      {
+        "title": {
+          "en": "Present",
+          "pl": "Prezentuj"
+        },
+        "text": {
+          "en": "Students complete their STEM journey by presenting their own innovation project.",
+          "pl": "Uczniowie kończą swoją ścieżkę STEM, prezentując własny projekt innowacyjny."
+        },
+        "image": "/images/step-4.jpg"
+      }
+    ]
+  },
+  "projects": {
+    "title": {
+      "en": "From Ideas to Real Projects",
+      "pl": "Od pomysłów do prawdziwych projektów"
+    },
+    "images": [
+      {
+        "image": "/images/project-1.png"
+      },
+      {
+        "image": "/images/project-2.png"
+      },
+      {
+        "image": "/images/project-3.jpg"
+      },
+      {
+        "image": "/images/project-4.jpg"
+      },
+      {
+        "image": "/images/project-5.jpg"
+      }
+    ]
+  },
+  "cta": {
+    "title": {
+      "en": "Ready to Start",
+      "pl": "Gotowi, by zacząć"
+    },
+    "text": {
+      "en": "Give your child the opportunity to build, create and innovate.",
+      "pl": "Daj swojemu dziecku szansę, by budowało, tworzyło i wprowadzało innowacje."
+    }
+  }
+}

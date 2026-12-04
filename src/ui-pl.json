@@ -1,0 +1,58 @@
+{
+  "pl": {
+    "nav.home": "Strona główna",
+    "nav.programs": "Programy",
+    "nav.about": "O nas",
+    "nav.enroll": "Zapisy",
+    "nav.contact": "Kontakt",
+    "nav.gallery": "Galeria",
+    "foot.contact": "Kontakt",
+    "foot.pages": "Strony",
+    "foot.copy": "© 2026 Robo School. Wszelkie prawa zastrzeżone.",
+    "btn.enroll": "ZAPISZ SIĘ",
+    "fx.top": "Do góry",
+    "fx.gears": "Zakręć zębatkami",
+    "alt.proj": "Projekt ucznia Robo School",
+    "e.pm": "zł / miesiąc",
+    "e.or": "LUB",
+    "d.mon": "Pon",
+    "d.tue": "Wt",
+    "d.wed": "Śr",
+    "d.thu": "Czw",
+    "d.fri": "Pt",
+    "d.sat": "Sob",
+    "c.addr": "Adres",
+    "c.phone": "Telefon i WhatsApp",
+    "c.hours": "Godziny otwarcia",
+    "c.closed": "Zamknięte",
+    "c.map": "Otwórz w Google Maps ↗",
+    "dl.mon": "Poniedziałek",
+    "dl.tue": "Wtorek",
+    "dl.wed": "Środa",
+    "dl.thu": "Czwartek",
+    "dl.fri": "Piątek",
+    "dl.sat": "Sobota",
+    "dl.sun": "Niedziela",
+    "alt.g": "Zdjęcie z zajęć Robo School"
+  },
+  "js": {
+    "en": {
+      "robot": [
+        "> Learn.",
+        "> Build.",
+        "> Innovate."
+      ],
+      "open": "OPEN NOW",
+      "closed": "CLOSED NOW"
+    },
+    "pl": {
+      "robot": [
+        "> Ucz się.",
+        "> Buduj.",
+        "> Twórz."
+      ],
+      "open": "TERAZ OTWARTE",
+      "closed": "TERAZ ZAMKNIĘTE"
+    }
+  }
+}

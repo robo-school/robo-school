@@ -1,0 +1,9 @@
+# Netlify: build the site from content/*.json on every change made in the admin panel
+[build]
+  command = "node build.js"
+  publish = "dist"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Netlify serves /about as about.html automatically (pretty URLs), so old links keep working.

@@ -1,0 +1,60 @@
+{
+  "phone": "+48 518 553 076",
+  "email": "info@roboschool.pl",
+  "address": "Aleja Komisji Edukacji Narodowej 36/lok 131, 02-797 Warszawa",
+  "map_query": "Aleja Komisji Edukacji Narodowej 36, 02-797 Warszawa",
+  "instagram_handle": "@roboschool.pl",
+  "instagram_url": "https://www.instagram.com/roboschool.pl/",
+  "facebook_name": "Robo School",
+  "facebook_url": "https://www.facebook.com/p/Robo-School-61584992600601/",
+  "enroll_form_main": "https://forms.gle/31pyi1sLxKV2gjTL7",
+  "enroll_form_enroll_page": "https://forms.gle/9iXGmEhrTxiknNqP7",
+  "hours": [
+    {
+      "day": "Monday",
+      "open": "15:00",
+      "close": "19:00",
+      "closed": false
+    },
+    {
+      "day": "Tuesday",
+      "open": "15:00",
+      "close": "19:00",
+      "closed": false
+    },
+    {
+      "day": "Wednesday",
+      "open": "15:00",
+      "close": "19:00",
+      "closed": false
+    },
+    {
+      "day": "Thursday",
+      "open": "15:00",
+      "close": "19:00",
+      "closed": false
+    },
+    {
+      "day": "Friday",
+      "open": "15:00",
+      "close": "19:00",
+      "closed": false
+    },
+    {
+      "day": "Saturday",
+      "open": "10:30",
+      "close": "14:00",
+      "closed": false
+    },
+    {
+      "day": "Sunday",
+      "open": "",
+      "close": "",
+      "closed": true
+    }
+  ],
+  "marquee": {
+    "en": "Tomorrow's Innovators Start Here. ✦ Learn. Build. Innovate. ✦",
+    "pl": "Przyszli innowatorzy zaczynają tutaj. ✦ Ucz się. Buduj. Twórz innowacje. ✦"
+  }
+}

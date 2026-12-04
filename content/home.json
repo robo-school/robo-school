@@ -1,0 +1,152 @@
+{
+  "hero": {
+    "title": {
+      "en": "Prepare Your Child for the *Future!*",
+      "pl": "Przygotuj swoje dziecko na *przyszłość!*"
+    },
+    "lead": {
+      "en": "Hands-on, project-based after-school STEM courses in English for ages 10–16: Coding & AI, Robotics, and 3D Printing.",
+      "pl": "Praktyczne, projektowe zajęcia pozalekcyjne STEM po angielsku dla dzieci w wieku 10–16 lat: programowanie i AI, robotyka oraz druk 3D."
+    },
+    "image": "/images/home-hero.jpg",
+    "orbit": [
+      {
+        "en": "Coding & AI",
+        "pl": "Programowanie i AI"
+      },
+      {
+        "en": "Robotics",
+        "pl": "Robotyka"
+      },
+      {
+        "en": "3D Printing",
+        "pl": "Druk 3D"
+      }
+    ]
+  },
+  "areas": {
+    "title": {
+      "en": "What Your Child Will Learn Across *6 Learning Areas*",
+      "pl": "Czego Twoje dziecko nauczy się w *6 obszarach*"
+    },
+    "items": [
+      {
+        "icon": "code",
+        "title": {
+          "en": "Coding & AI",
+          "pl": "Programowanie i AI"
+        },
+        "text": {
+          "en": "Turn ideas into code and discover how artificial intelligence works.",
+          "pl": "Zamieniaj pomysły w kod i odkrywaj, jak działa sztuczna inteligencja."
+        },
+        "image": "/images/area-coding.jpg"
+      },
+      {
+        "icon": "cube",
+        "title": {
+          "en": "3D Design",
+          "pl": "Projektowanie 3D"
+        },
+        "text": {
+          "en": "Design, create, and bring your own ideas to life with 3D printing.",
+          "pl": "Projektuj, twórz i ożywiaj własne pomysły dzięki drukowi 3D."
+        },
+        "image": "/images/area-3d.jpg"
+      },
+      {
+        "icon": "robot",
+        "title": {
+          "en": "Robotics",
+          "pl": "Robotyka"
+        },
+        "text": {
+          "en": "Build and program robots that move, respond, and solve challenges.",
+          "pl": "Buduj i programuj roboty, które się poruszają, reagują i rozwiązują zadania."
+        },
+        "image": "/images/area-robotics.jpg"
+      },
+      {
+        "icon": "bolt",
+        "title": {
+          "en": "Electronics",
+          "pl": "Elektronika"
+        },
+        "text": {
+          "en": "Explore circuits, sensors, and the technology behind smart devices.",
+          "pl": "Poznawaj obwody, czujniki i technologię stojącą za inteligentnymi urządzeniami."
+        },
+        "image": "/images/area-electronics.jpg"
+      },
+      {
+        "icon": "gear",
+        "title": {
+          "en": "Mechatronics",
+          "pl": "Mechatronika"
+        },
+        "text": {
+          "en": "Combine mechanics, electronics, and coding to create intelligent machines.",
+          "pl": "Łącz mechanikę, elektronikę i programowanie, aby tworzyć inteligentne maszyny."
+        },
+        "image": "/images/area-mechatronics.jpg"
+      },
+      {
+        "icon": "bulb",
+        "title": {
+          "en": "Innovation Projects",
+          "pl": "Projekty innowacyjne"
+        },
+        "text": {
+          "en": "Transform creative ideas into real projects that solve everyday problems.",
+          "pl": "Zamieniaj kreatywne pomysły w prawdziwe projekty, które rozwiązują codzienne problemy."
+        },
+        "image": "/images/area-innovation.jpg"
+      }
+    ]
+  },
+  "why": {
+    "title": {
+      "en": "Why Parents Choose Robo School",
+      "pl": "Dlaczego rodzice wybierają Robo School"
+    },
+    "items": [
+      {
+        "icon": "tools",
+        "title": {
+          "en": "Project-Based Learning",
+          "pl": "Nauka przez projekty"
+        },
+        "text": {
+          "en": "Children learn by designing, building, and programming real projects, turning knowledge into practical skills.",
+          "pl": "Dzieci uczą się, projektując, budując i programując prawdziwe projekty, zamieniając wiedzę w praktyczne umiejętności."
+        }
+      },
+      {
+        "icon": "users",
+        "title": {
+          "en": "Small Class Sizes",
+          "pl": "Małe grupy"
+        },
+        "text": {
+          "en": "With a maximum of 8 students per class, every child receives personal attention, guidance, and support.",
+          "pl": "Maksymalnie 8 uczniów w grupie, dzięki czemu każde dziecko otrzymuje indywidualną uwagę, wskazówki i wsparcie."
+        }
+      },
+      {
+        "icon": "cap",
+        "title": {
+          "en": "Expert STEM Instructors",
+          "pl": "Doświadczeni instruktorzy STEM"
+        },
+        "text": {
+          "en": "Our STEM instructors combine technical knowledge with hands-on teaching to guide and inspire young innovators.",
+          "pl": "Nasi instruktorzy STEM łączą wiedzę techniczną z praktycznym nauczaniem, aby prowadzić i inspirować młodych innowatorów."
+        }
+      }
+    ]
+  },
+  "quote": {
+    "en": "Giving every child the confidence to *create*, *innovate* and *succeed*.",
+    "pl": "Dajemy każdemu dziecku pewność siebie, by *tworzyć*, *wprowadzać innowacje* i *odnosić sukcesy*."
+  }
+}

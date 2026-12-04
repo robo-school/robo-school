@@ -1,0 +1,39 @@
+{
+  "hero": {
+    "title": {
+      "en": "WHO WE *ARE*",
+      "pl": "KIM *JESTEŚMY*"
+    },
+    "p1": {
+      "en": "Robo School is a modern after-school STEM education center in Warsaw, offering hands-on technology courses for children aged 10–16.",
+      "pl": "Robo School to nowoczesne pozalekcyjne centrum edukacji STEM w Warszawie, oferujące praktyczne kursy technologiczne dla dzieci w wieku 10–16 lat."
+    },
+    "p2": {
+      "en": "Through coding, artificial intelligence, robotics, electronics, 3D design and printing, and mechatronics, we help students develop creativity, practical skills, and confidence for the future.",
+      "pl": "Poprzez programowanie, sztuczną inteligencję, robotykę, elektronikę, projektowanie i druk 3D oraz mechatronikę pomagamy uczniom rozwijać kreatywność, praktyczne umiejętności i pewność siebie na przyszłość."
+    },
+    "image": "/images/about-who.jpg"
+  },
+  "mission": {
+    "title": {
+      "en": "Our Mission & Philosophy",
+      "pl": "Nasza misja i filozofia"
+    },
+    "p1": {
+      "en": "Our mission is to inspire the next generation of innovators through practical and creative STEM education.",
+      "pl": "Naszą misją jest inspirowanie kolejnego pokolenia innowatorów poprzez praktyczną i kreatywną edukację STEM."
+    },
+    "p2": {
+      "en": "We believe children learn best by doing. Instead of simply memorizing theory, students explore ideas, design, code, build, and improve real projects.",
+      "pl": "Wierzymy, że dzieci najlepiej uczą się przez działanie. Zamiast po prostu zapamiętywać teorię, uczniowie odkrywają pomysły, projektują, programują, budują i ulepszają prawdziwe projekty."
+    },
+    "p3": {
+      "en": "Through hands-on experience, they develop confidence, creativity, problem-solving skills, and independent thinking.",
+      "pl": "Dzięki praktycznemu doświadczeniu rozwijają pewność siebie, kreatywność, umiejętność rozwiązywania problemów i samodzielne myślenie."
+    },
+    "quote": {
+      "en": "We prepare children not just to use technology, but to *create it*.",
+      "pl": "Przygotowujemy dzieci nie tylko do korzystania z technologii, ale do jej *tworzenia*."
+    }
+  }
+}
