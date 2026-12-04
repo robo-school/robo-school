@@ -2,7 +2,7 @@
    The GitHub repo is detected automatically on Netlify (REPOSITORY_URL), or set CMS_REPO=owner/name.
    Field "name"s are the keys in content/*.json — don't rename them; labels/hints are free to change. */
 const fromNetlify = (process.env.REPOSITORY_URL || '').match(/github\.com[/:]([^/]+\/[^/.]+)/);
-const REPO = process.env.CMS_REPO || (fromNetlify && fromNetlify[1]) || 'Yersulltann/robo-school';
+const REPO = process.env.CMS_REPO || (fromNetlify && fromNetlify[1]) || 'robo-school/robo-school';
 const SITE_URL = 'https://roboschool.pl';
 
 const HL = 'İpucu: Bir kelimeyi renkli göstermek için *yıldız* içine alın.';
@@ -71,7 +71,7 @@ module.exports = {
           { label: 'Veliler neden bizi seçiyor', name: 'why', widget: 'object', fields: [
             T('Bölüm başlığı', 'title'),
             { label: 'Kartlar', name: 'items', widget: 'list', summary: '{{fields.title.en}}', fields: [
-              { label: 'Simge', name: 'icon', widget: 'select', options: ICONS }, T('Başlık', 'title'), T('Metin', 'text', { long: true })] }] },
+              { label: 'Simge', name: 'icon', widget: 'select', options: ICONS }, T('Başlık', 'title'), T('Metin', 'text', { long: true }), { ...IMG(), required: false, hint: 'İsteğe bağlı. Fotoğraf eklerseniz kart, öğrenme alanları kartları gibi görünür.' }] }] },
           T('Dişlilerin yanındaki alıntı', 'quote', { long: true, hint: HL })
         ]
       },

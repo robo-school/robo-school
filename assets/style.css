@@ -170,7 +170,7 @@ h2{font-size:clamp(32px,4.6vw,58px);line-height:1.05;letter-spacing:-.02em;margi
 .marquee .track{display:flex;width:max-content;animation:scroll 28s linear infinite;padding:14px 0}
 .marquee span{font-weight:700;font-size:clamp(18px,2.4vw,28px);white-space:nowrap;padding:0 26px;display:flex;align-items:center;gap:26px}
 .marquee span i{font-style:normal;display:inline-block;animation:spin 6s linear infinite}
-@keyframes scroll{to{transform:translateX(-50%)}}
+@keyframes scroll{from{transform:translateX(-50%)}to{transform:translateX(0)}}
 
 /* ---------- photo HUD ---------- */
 .scan{position:relative;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);aspect-ratio:4/3;background:var(--panel)}
@@ -625,3 +625,9 @@ h1.chars.rv{opacity:1;transform:none}
 .glow{filter:none;opacity:1;width:90vw;height:90vw}
 .glow.a{background:radial-gradient(circle,color-mix(in srgb,var(--gold) 22%,transparent),transparent 65%)}
 .glow.b{background:radial-gradient(circle,color-mix(in srgb,var(--cyan) 14%,transparent),transparent 65%)}
+
+/* "Why parents choose us" cards with photos */
+.why .why-card .bd{position:relative;padding-top:0}
+.why .why-ico{display:block;position:relative;z-index:2;margin:-30px 0 14px;width:max-content}
+.why .why-ico .ico{margin:0;width:58px;height:58px;background:var(--panel);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);box-shadow:var(--shadow);transition:transform .5s var(--ease)}
+.why .why-card:hover .why-ico .ico{transform:rotate(-8deg) scale(1.08)}

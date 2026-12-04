@@ -38,7 +38,7 @@
       if (Math.abs(v) > 1) dir = v > 0 ? 1 : -1;
       boost = boost * .92 + Math.min(Math.abs(v), 120) * .08;
       const half = track.scrollWidth / 2;
-      x -= (0.6 + boost * .35) * dir;
+      x += (0.6 + boost * .35) * dir; // moves left → right; scrolling up reverses it
       if (x <= -half) x += half; if (x > 0) x -= half;
       track.style.transform = `translate3d(${x}px,0,0)`;
       requestAnimationFrame(loop);

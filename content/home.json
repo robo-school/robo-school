@@ -119,7 +119,8 @@
         "text": {
           "en": "Children learn by designing, building, and programming real projects, turning knowledge into practical skills.",
           "pl": "Dzieci uczą się, projektując, budując i programując prawdziwe projekty, zamieniając wiedzę w praktyczne umiejętności."
-        }
+        },
+        "image": "/images/gallery-11.jpg"
       },
       {
         "icon": "users",
@@ -130,7 +131,8 @@
         "text": {
           "en": "With a maximum of 8 students per class, every child receives personal attention, guidance, and support.",
           "pl": "Maksymalnie 8 uczniów w grupie, dzięki czemu każde dziecko otrzymuje indywidualną uwagę, wskazówki i wsparcie."
-        }
+        },
+        "image": "/images/gallery-14.jpg"
       },
       {
         "icon": "cap",
@@ -141,7 +143,8 @@
         "text": {
           "en": "Our STEM instructors combine technical knowledge with hands-on teaching to guide and inspire young innovators.",
           "pl": "Nasi instruktorzy STEM łączą wiedzę techniczną z praktycznym nauczaniem, aby prowadzić i inspirować młodych innowatorów."
-        }
+        },
+        "image": "/images/gallery-01.jpg"
       }
     ]
   },

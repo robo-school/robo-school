@@ -132,7 +132,12 @@ ${H.areas.items.map((a, i) => `    <article class="feat rv${d(i)}">
 <section class="sec tight"><div class="wrap">
   ${tx('h2', H.why.title, 'class="rv"')}
   <div class="why">
-${H.why.items.map((w, i) => `    <article class="mod rv${i ? ' d' + i : ''}"><span class="led"></span>${ico(w.icon)}${tx('h3', w.title)}${tx('p', w.text)}</article>`).join('\n')}
+${H.why.items.map((w, i) => w.image
+    ? `    <article class="feat why-card rv${d(i)}">
+      <div class="ph"><img loading="lazy" src="${img(w.image, 800)}" ${altKey(w.title)}></div>
+      <div class="bd"><span class="why-ico">${ico(w.icon)}</span>${tx('h3', w.title)}${tx('p', w.text)}</div>
+    </article>`
+    : `    <article class="mod rv${i ? ' d' + i : ''}"><span class="led"></span>${ico(w.icon)}${tx('h3', w.title)}${tx('p', w.text)}</article>`).join('\n')}
   </div>
   <div class="band with-gears rv" style="margin-top:40px">
     ${tx('blockquote', H.quote, 'data-light')}
