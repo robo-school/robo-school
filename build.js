@@ -54,6 +54,7 @@ const ICO = {
 const ico = k => `<div class="ico"><svg viewBox="0 0 24 24">${ICO[k] || ICO.star}</svg></div>`;
 const d = i => (i % 3 ? ' d' + (i % 3) : '');
 const S = C.settings;
+for (const k of Object.keys(S)) if (typeof S[k] === 'string') S[k] = S[k].trim(); // ignore stray spaces typed in the admin panel
 const formMain = esc(S.enroll_form_main), formEnroll = esc(S.enroll_form_enroll_page);
 const btnEnroll = href => `<a class="btn" href="${href}" target="_blank" rel="noopener" data-i18n="btn.enroll">ENROLL NOW</a>`;
 
