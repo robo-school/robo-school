@@ -59,7 +59,7 @@ const formMain = esc(S.enroll_form_main), formEnroll = esc(S.enroll_form_enroll_
 const btnEnroll = href => `<a class="btn" href="${href}" target="_blank" rel="noopener" data-i18n="btn.enroll">ENROLL NOW</a>`;
 
 /* ---------- page shell ---------- */
-const FAVICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='26' fill='none' stroke='%23fcbf12' stroke-width='16'/%3E%3Cg fill='%23fcbf12'%3E%3Crect x='42' y='4' width='16' height='18' rx='3'/%3E%3Crect x='42' y='78' width='16' height='18' rx='3'/%3E%3Crect x='4' y='42' width='18' height='16' rx='3'/%3E%3Crect x='78' y='42' width='18' height='16' rx='3'/%3E%3C/g%3E%3C/svg%3E";
+const FAVICON = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="378 434 152 152"><g fill="#FFB800"><circle cx="454" cy="510" r="43" fill="none" stroke="#FFB800" stroke-width="22"/>${Array.from({length:8},(_,i)=>`<rect x="443" y="440" width="22" height="22" rx="3" transform="rotate(${i*45} 454 510)"/>`).join('')}</g></svg>`);
 const shell = (page, title, desc, body) => `<!doctype html>
 <html lang="en" data-theme="dark">
 <head>
