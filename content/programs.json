@@ -68,19 +68,22 @@
     },
     "images": [
       {
-        "image": "/images/project-1.png"
-      },
-      {
-        "image": "/images/project-2.png"
-      },
-      {
-        "image": "/images/project-3.jpg"
-      },
-      {
         "image": "/images/project-4.jpg"
       },
       {
-        "image": "/images/project-5.jpg"
+        "image": "/images/img_20261130_232404.jpg"
+      },
+      {
+        "image": "/images/screwless-yellow-ring-robotic-arm.png"
+      },
+      {
+        "image": "/images/diy-traffic-light-arduino-project.png"
+      },
+      {
+        "image": "/images/3d-printed-arduino-sensor-car.png"
+      },
+      {
+        "image": "/images/yellow-guard-quadcopter-on-wooden-table.png"
       }
     ]
   },
