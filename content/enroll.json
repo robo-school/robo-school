@@ -121,6 +121,20 @@
             "en": "Project Certificates",
             "pl": "Certyfikaty za projekty"
           }
+        },
+        {
+          "emoji": "💬",
+          "text": {
+            "en": "Classes in English or Polish",
+            "pl": "Zajęcia w języku polskim lub angielskim   "
+          }
+        },
+        {
+          "emoji": "📦",
+          "text": {
+            "en": "All Materials Included",
+            "pl": "Wszystkie materiały w cenie"
+          }
         }
       ]
     }
