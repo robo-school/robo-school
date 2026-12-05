@@ -6,19 +6,22 @@
     },
     "slides": [
       {
-        "image": "/images/project-1.png"
-      },
-      {
-        "image": "/images/project-2.png"
-      },
-      {
-        "image": "/images/project-3.jpg"
-      },
-      {
         "image": "/images/project-4.jpg"
       },
       {
-        "image": "/images/project-5.jpg"
+        "image": "/images/3d-printed-gear-tray-in-workshop.png"
+      },
+      {
+        "image": "/images/diy-traffic-light-arduino-project.png"
+      },
+      {
+        "image": "/images/img_20261130_232404.jpg"
+      },
+      {
+        "image": "/images/gallery-07.jpg"
+      },
+      {
+        "image": "/images/project-2.png"
       }
     ]
   },
