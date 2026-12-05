@@ -61,7 +61,7 @@ const btnEnroll = href => `<a class="btn" href="${href}" target="_blank" rel="no
 /* ---------- page shell ---------- */
 const FAVICON = "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ccircle cx='50' cy='50' r='26' fill='none' stroke='%23fcbf12' stroke-width='16'/%3E%3Cg fill='%23fcbf12'%3E%3Crect x='42' y='4' width='16' height='18' rx='3'/%3E%3Crect x='42' y='78' width='16' height='18' rx='3'/%3E%3Crect x='4' y='42' width='18' height='16' rx='3'/%3E%3Crect x='78' y='42' width='18' height='16' rx='3'/%3E%3C/g%3E%3C/svg%3E";
 const shell = (page, title, desc, body) => `<!doctype html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -71,7 +71,7 @@ const shell = (page, title, desc, body) => `<!doctype html>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Orbitron:wght@700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/style.css">
-<script>(function(){var t,l;try{t=localStorage.getItem('rs-theme');l=localStorage.getItem('rs-lang')}catch(e){}var d=document.documentElement;d.dataset.theme=t==='dark'?'dark':'light';if(l==='pl'){d.lang='pl';d.classList.add('swapping')}})()</script>
+<script>(function(){var t,l;try{t=localStorage.getItem('rs-theme');l=localStorage.getItem('rs-lang')}catch(e){}var d=document.documentElement;d.dataset.theme=t==='light'?'light':'dark';if(l==='pl'){d.lang='pl';d.classList.add('swapping')}})()</script>
 </head>
 <body data-page="${page}">
 ${body}
