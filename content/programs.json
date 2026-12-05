@@ -5,8 +5,8 @@
       "pl": "Poznaj nasze programy *STEM*"
     },
     "lead": {
-      "en": "Explore a comprehensive STEM journey where children learn coding, AI, robotics, electronics, 3D design and innovation through real hands-on projects. Each module is connected, helping students build practical skills, confidence and creative problem-solving step by step.",
-      "pl": "Odkryj kompleksową ścieżkę STEM, na której dzieci uczą się programowania, AI, robotyki, elektroniki, projektowania 3D i innowacji poprzez prawdziwe, praktyczne projekty. Każdy moduł jest powiązany z kolejnym, pomagając uczniom krok po kroku rozwijać praktyczne umiejętności, pewność siebie i kreatywne rozwiązywanie problemów."
+      "en": "Explore a comprehensive STEM learning journey where children discover coding, AI, robotics, electronics, 3D design and printing, mechatronics, and innovation through hands-on projects. Each module builds on the previous one, helping students develop practical skills, confidence, and creative problem-solving abilities step by step.",
+      "pl": "Odkryj kompleksowy program edukacyjny STEM, w ramach którego dzieci i młodzież poznają programowanie, AI, robotykę, elektronikę, projektowanie i druk 3D oraz mechatronikę, realizując praktyczne, innowacyjne projekty. Każdy kolejny moduł bazuje na wcześniej zdobytej wiedzy, rozwijając praktyczne umiejętności, pewność siebie oraz zdolność kreatywnego rozwiązywania problemów."
     }
   },
   "steps": {
@@ -22,7 +22,7 @@
         },
         "text": {
           "en": "Students discover coding, design, electronics and robotics through guided hands-on activities.",
-          "pl": "Uczniowie poznają programowanie, projektowanie, elektronikę i robotykę podczas praktycznych zajęć z instruktorem."
+          "pl": "Uczniowie poznają programowanie, projektowanie i robotykę poprzez praktyczne ćwiczenia."
         },
         "image": "/images/step-1.jpg"
       },
@@ -64,7 +64,7 @@
   "projects": {
     "title": {
       "en": "From Ideas to Real Projects",
-      "pl": "Od pomysłów do prawdziwych projektów"
+      "pl": "Od pomysłu do realizacji"
     },
     "images": [
       {
@@ -87,11 +87,11 @@
   "cta": {
     "title": {
       "en": "Ready to Start",
-      "pl": "Gotowi, by zacząć"
+      "pl": "Czas zacząć przygodę z technologią!"
     },
     "text": {
       "en": "Give your child the opportunity to build, create and innovate.",
-      "pl": "Daj swojemu dziecku szansę, by budowało, tworzyło i wprowadzało innowacje."
+      "pl": "Daj swojemu dziecku szansę na tworzenie, budowanie i odkrywanie nowych technologii."
     }
   }
 }
