@@ -2,7 +2,7 @@
   "hero": {
     "title": {
       "en": "Let's Build the *Future* Together",
-      "pl": "Budujmy *przyszłość* razem"
+      "pl": "Budujmy Razem *Przyszłość*"
     },
     "lead": {
       "en": "Whether you have questions about our STEM courses or are ready to enroll your child, we'd love to hear from you.",
@@ -17,7 +17,7 @@
     },
     "question": {
       "en": "Have a question or ready to enroll? We're here to help.",
-      "pl": "Masz pytanie lub chcesz zapisać dziecko? Jesteśmy tu, aby pomóc."
+      "pl": "Masz pytania dotyczące naszych zajęć STEM lub chcesz zapisać swoje dziecko? Chętnie z Tobą porozmawiamy."
     }
   }
 }
