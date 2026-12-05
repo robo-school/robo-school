@@ -1,8 +1,8 @@
 {
   "hero": {
     "title": {
-      "en": "Hands-on STEM projects where children design, code, build, and take their creations *home!*",
-      "pl": "Praktyczne projekty STEM, w których dzieci projektują, programują, budują i zabierają swoje dzieła *do domu!*"
+      "en": "Hands-on STEM projects where children design, code, build, and take their creations *home!* ",
+      "pl": "Praktyczne projekty STEM, w których dzieci projektują, programują, budują i zabierają swoje projekty *do domu!*"
     },
     "slides": [
       {
@@ -30,7 +30,7 @@
       },
       "days": {
         "en": "2 days per week",
-        "pl": "2 dni w tygodniu"
+        "pl": "2 razy w tygodniu"
       },
       "price": "1,200",
       "highlight": true,
@@ -46,7 +46,7 @@
           "emoji": "👨‍🏫",
           "text": {
             "en": "Max. 8 Students",
-            "pl": "Maks. 8 uczniów"
+            "pl": "Maks. 8 uczestników w grupie"
           }
         },
         {
@@ -60,7 +60,21 @@
           "emoji": "🏆",
           "text": {
             "en": "Project Certificates",
-            "pl": "Certyfikaty za projekty"
+            "pl": "Certyfikaty ukończenia projektów"
+          }
+        },
+        {
+          "emoji": "💬",
+          "text": {
+            "en": "Classes in English or Polish",
+            "pl": "Zajęcia w języku polskim lub angielskim   "
+          }
+        },
+        {
+          "emoji": "📦",
+          "text": {
+            "en": "All Materials Included ",
+            "pl": "Wszystkie materiały w cenie"
           }
         }
       ]
@@ -111,7 +125,7 @@
   "schedule": {
     "title": {
       "en": "Class Schedule",
-      "pl": "Plan zajęć"
+      "pl": "Harmonogram zajęć"
     },
     "groups": [
       {
@@ -177,7 +191,7 @@
   "cta": {
     "title": {
       "en": "Ready to Start!",
-      "pl": "Gotowi do startu!"
+      "pl": "Czas na przygodę z technologią!"
     },
     "text": {
       "en": "Let your child discover the exciting world of robotics, coding, and innovation through hands-on STEM project.",
