@@ -63,6 +63,14 @@ const FAVICON = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://w
 const shell = (page, title, desc, body) => `<!doctype html>
 <html lang="en" data-theme="dark">
 <head>
+<!-- Google Analytics 4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-DZCDKW61TY"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-DZCDKW61TY');
+</script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
