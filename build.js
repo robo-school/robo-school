@@ -63,13 +63,161 @@ const FAVICON = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://w
 const shell = (page, title, desc, body) => `<!doctype html>
 <html lang="en" data-theme="dark">
 <head>
-<!-- Google Analytics 4 -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-DZCDKW61TY"></script>
+<!-- Google Consent Mode V2 -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-DZCDKW61TY');
+
+  gtag('consent', 'default', {
+    analytics_storage: 'denied',
+    ad_storage: 'denied',
+    ad_user_data: 'denied',
+    ad_personalization: 'denied'
+  });
+
+  window.rsAnalyticsLoaded = false;
+
+  window.rsEnableAnalytics = function(){
+    gtag('consent', 'update', {
+      analytics_storage: 'granted'
+    });
+
+    if (window.rsAnalyticsLoaded) return;
+    window.rsAnalyticsLoaded = true;
+
+    var script = document.createElement('script');
+    script.async = true;
+    script.src = 'https://www.googletagmanager.com/gtag/js?id=G-DZCDKW61TY';
+    document.head.appendChild(script);
+
+    gtag('js', new Date());
+    gtag('config', 'G-DZCDKW61TY');
+  };
+</script>
+<!-- Robo School Cookie Consent -->
+<script>
+(function(){
+  var key = 'rs-cookie-consent-v1';
+  var choice = null;
+
+  try {
+    choice = localStorage.getItem(key);
+  } catch(e) {}
+
+  if(choice === 'accepted'){
+    window.rsEnableAnalytics();
+  }
+
+  document.addEventListener('DOMContentLoaded', function(){
+
+    var style = document.createElement('style');
+    style.textContent =
+      '#rs-cookie-banner{position:fixed;bottom:20px;left:20px;right:20px;max-width:520px;z-index:99999;background:#0b1020;color:#fff;padding:22px;border:1px solid #ffb800;border-radius:14px;box-shadow:0 10px 40px #0006;font-family:Arial,sans-serif}' +
+      '#rs-cookie-banner h3{margin:0 0 12px;color:#ffb800;font-size:20px}' +
+      '#rs-cookie-banner p{font-size:14px;line-height:1.6;margin:0 0 16px}' +
+      '#rs-cookie-banner button{flex:1;background:#ffb800;color:#111;border:0;border-radius:7px;padding:12px;cursor:pointer;font-weight:bold}' +
+      '#rs-cookie-buttons{display:flex;gap:10px;flex-wrap:wrap}' +
+      '#rs-cookie-settings{background:transparent;color:inherit;border:0;text-decoration:underline;cursor:pointer;padding:12px;font-size:13px}' +
+      '#rs-cookie-banner[hidden]{display:none}';
+
+    document.head.appendChild(style);
+
+    var banner = document.createElement('section');
+    banner.id = 'rs-cookie-banner';
+    banner.hidden = choice === 'accepted' || choice === 'rejected';
+
+    banner.innerHTML =
+      '<h3 id="rs-cookie-title"></h3>' +
+      '<p id="rs-cookie-text"></p>' +
+      '<div id="rs-cookie-buttons">' +
+      '<button type="button" id="rs-cookie-accept"></button>' +
+      '<button type="button" id="rs-cookie-reject"></button>' +
+      '</div>';
+
+    document.body.appendChild(banner);
+
+    var settings = document.createElement('button');
+    settings.id = 'rs-cookie-settings';
+    settings.type = 'button';
+
+    var footer = document.querySelector('footer');
+    (footer || document.body).appendChild(settings);
+
+    function updateLanguage(){
+      var pl = document.documentElement.lang === 'pl';
+
+      document.getElementById('rs-cookie-title').textContent =
+        pl ? 'Szanujemy Twoją prywatność' :
+        'We respect your privacy';
+
+      document.getElementById('rs-cookie-text').textContent =
+        pl ? 'Za Twoją zgodą używamy Google Analytics do analizy ruchu na stronie. Możesz odmówić lub zmienić swoją decyzję w dowolnym momencie.' :
+        'With your permission, we use Google Analytics to measure website traffic. You can decline or change your choice at any time.';
+
+      document.getElementById('rs-cookie-accept').textContent =
+        pl ? 'Akceptuj' : 'Accept';
+
+      document.getElementById('rs-cookie-reject').textContent =
+        pl ? 'Odrzuć' : 'Reject';
+
+      settings.textContent =
+        pl ? 'Ustawienia plików cookie' : 'Cookie Settings';
+    }
+
+    function saveChoice(value){
+      try {
+        localStorage.setItem(key, value);
+      } catch(e) {}
+      choice = value;
+      banner.hidden = true;
+    }
+
+    document.getElementById('rs-cookie-accept').onclick = function(){
+      saveChoice('accepted');
+      window.rsEnableAnalytics();
+    };
+
+    document.getElementById('rs-cookie-reject').onclick = function(){
+      saveChoice('rejected');
+
+      if(window.rsAnalyticsLoaded){
+        window['ga-disable-G-DZCDKW61TY'] = true;
+
+        gtag('consent', 'update', {
+          analytics_storage: 'denied',
+          ad_storage: 'denied',
+          ad_user_data: 'denied',
+          ad_personalization: 'denied'
+        });
+
+        document.cookie.split(';').forEach(function(c){
+          var name = c.split('=')[0].trim();
+
+          if(name === '_ga' || name.indexOf('_ga_') === 0){
+            ['', ';domain=roboschool.pl',
+             ';domain=.roboschool.pl'].forEach(function(d){
+              document.cookie = name +
+                '=;Max-Age=0;path=/' + d;
+            });
+          }
+        });
+
+        location.reload();
+      }
+    };
+
+    settings.onclick = function(){
+      banner.hidden = false;
+    };
+
+    updateLanguage();
+
+    new MutationObserver(updateLanguage).observe(
+      document.documentElement,
+      {attributes:true, attributeFilter:['lang']}
+    );
+  });
+})();
 </script>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
