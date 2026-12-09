@@ -91,6 +91,7 @@ const shell = (page, title, desc, body) => `<!doctype html>
     document.head.appendChild(script);
 
     gtag('js', new Date());
+    gtag('config', 'AW-18617558292');
     gtag('config', 'G-DZCDKW61TY');
   };
 </script>
