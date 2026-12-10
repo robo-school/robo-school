@@ -275,6 +275,33 @@ const cta = (c, form) => `
 const corners = '<span class="corner tl"></span><span class="corner tr"></span><span class="corner bl"></span><span class="corner br"></span>';
 
 /* ---------- pages ---------- */
+
+// "Upcoming event" poster block (home). Hidden when show is off; main.js also hides it once the event has ended.
+const MON_EN = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], MON_PL = ['sty','lut','mar','kwi','maj','cze','lip','sie','wrz','paź','lis','gru'];
+function eventBlock(E) {
+  if (!E || !E.show || !E.date) return '';
+  const dt = new Date(E.date + 'T12:00:00Z'); if (isNaN(dt)) return '';
+  const wd = dt.getUTCDay(), dd = dt.getUTCDate(), mo = dt.getUTCMonth();
+  const kd = `${PAGE}.evd${++keyN}`; PL[kd] = `${DAY_S_PL[wd]}, ${dd} ${MON_PL[mo]}`;
+  const time = esc([E.start, E.end].filter(Boolean).join('–'));
+  const iso = t => `${E.date}T${/^\d{1,2}:\d{2}$/.test(t || '') ? t.padStart(5, '0') : '00:00'}:00`;
+  const join = E.join_url ? esc(E.join_url) : formMain, more = esc(E.more_url || '');
+  return `
+<section class="sec tight event-sec" data-event-start="${iso(E.start)}" data-event-end="${iso(E.end || '23:59')}"><div class="wrap">
+  <article class="event rv">
+    <img src="${img(E.image, 1600)}" ${altKey(E.title)}>
+    <div class="in">
+      <span class="tag" data-i18n="ev.tag">// UPCOMING EVENT</span>
+      ${tx('h3', E.title)}
+      ${tx('p', E.text)}
+      <div class="meta"><span>📅 <b data-i18n="${kd}">${DAY_S_EN[wd]}, ${dd} ${MON_EN[mo]}</b></span>${time ? `<span>🕥 ${time}</span>` : ''}${E.place && E.place.en ? `<span>📍 ${tx('b', E.place)}</span>` : ''}</div>
+      <div class="row"><div class="cd" data-cd aria-hidden="true"></div>
+        <a class="btn" href="${join}" target="_blank" rel="noopener"${join === formMain || join === formEnroll ? ' data-rs-enrollment="true"' : ''}>${tx('span', E.join_label || { en: 'Join the event', pl: 'Dołącz' })} →</a>
+        ${more ? `<a class="btn ghost" href="${more}" data-i18n="ev.more">Learn more</a>` : ''}</div>
+    </div>
+  </article>
+</div></section>`;
+}
 const pages = {};
 
 PAGE = 'home'; { const H = C.home, pos = [['50%', '3%'], ['93%', '72%'], ['7%', '72%'], ['97%', '35%'], ['3%', '35%']];
@@ -298,7 +325,7 @@ ${(H.hero.orbit || []).slice(0, 5).map((o, i) => `        <div class="pill" styl
   </div>
   <span class="scroll-cue" aria-hidden="true"></span>
 </header>
-
+${eventBlock(H.event)}
 <section class="sec"><div class="wrap">
   ${tx('h2', H.areas.title, 'class="rv"')}
   <div class="areas">

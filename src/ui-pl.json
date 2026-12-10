@@ -33,7 +33,9 @@
     "dl.fri": "Piątek",
     "dl.sat": "Sobota",
     "dl.sun": "Niedziela",
-    "alt.g": "Zdjęcie z zajęć Robo School"
+    "alt.g": "Zdjęcie z zajęć Robo School",
+    "ev.tag": "// NADCHODZĄCE WYDARZENIE",
+    "ev.more": "Więcej"
   },
   "js": {
     "en": {
@@ -43,7 +45,13 @@
         "> Innovate."
       ],
       "open": "OPEN NOW",
-      "closed": "CLOSED NOW"
+      "closed": "CLOSED NOW",
+      "cd": [
+        "DAYS",
+        "HRS",
+        "MIN",
+        "SEC"
+      ]
     },
     "pl": {
       "robot": [
@@ -52,7 +60,13 @@
         "> Twórz."
       ],
       "open": "TERAZ OTWARTE",
-      "closed": "TERAZ ZAMKNIĘTE"
+      "closed": "TERAZ ZAMKNIĘTE",
+      "cd": [
+        "DNI",
+        "GODZ",
+        "MIN",
+        "SEK"
+      ]
     }
   }
 }

@@ -241,6 +241,23 @@
     render(); setInterval(render, 60000); document.addEventListener('langchange', render);
   }
 
+  /* ---------- upcoming event: countdown, hidden once it has ended ---------- */
+  const evSec = document.querySelector('[data-event-start]');
+  if (evSec) {
+    // event times are Warsaw local time; find the Warsaw UTC offset for that date
+    const warsaw = s => { const t = new Date(s + 'Z'), w = new Date(t.toLocaleString('en-US', { timeZone: 'Europe/Warsaw' })), u = new Date(t.toLocaleString('en-US', { timeZone: 'UTC' })); return t.getTime() - (w - u); };
+    const start = warsaw(evSec.dataset.eventStart), end = warsaw(evSec.dataset.eventEnd), cd = evSec.querySelector('[data-cd]');
+    const tick = () => {
+      const now = Date.now();
+      if (now > end) { evSec.remove(); clearInterval(timer); return; }
+      const s = Math.max(0, Math.floor((start - now) / 1000));
+      if (!s) { cd.innerHTML = ''; return; }
+      const L = js('cd') || ['DAYS', 'HRS', 'MIN', 'SEC'];
+      cd.innerHTML = [s / 86400, s % 86400 / 3600, s % 3600 / 60, s % 60].map((n, i) => `<div><b>${String(Math.floor(n)).padStart(2, '0')}</b><span>${L[i]}</span></div>`).join('');
+    };
+    const timer = setInterval(tick, 1000); tick(); document.addEventListener('langchange', tick);
+  }
+
   /* ---------- lightbox ---------- */
   const tiles = [...document.querySelectorAll('.tile')];
   if (tiles.length) {

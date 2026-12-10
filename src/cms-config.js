@@ -64,6 +64,17 @@ module.exports = {
             T('Büyük başlık', 'title', { hint: HL }), T('Başlığın altındaki metin', 'lead', { long: true }), IMG('Yuvarlak fotoğraf'),
             { label: 'Fotoğrafın etrafındaki etiketler (en fazla 5)', name: 'orbit', widget: 'list', max: 5, summary: '{{fields.en}}', fields: [
               { label: 'İngilizce (English)', name: 'en', widget: 'string' }, { label: 'Lehçe (Polski)', name: 'pl', widget: 'string' }] }] },
+          { label: '📅 Yaklaşan etkinlik', name: 'event', widget: 'object', collapsed: false,
+            hint: 'Ana sayfada, üst bölümün hemen altında görünür. Etkinlik bittikten sonra kendiliğinden gizlenir.', fields: [
+            { label: 'Ana sayfada göster', name: 'show', widget: 'boolean', default: false, hint: 'Kapalıysa blok sitede görünmez.' },
+            T('Başlık', 'title', { hint: HL }), T('Açıklama', 'text', { long: true }), IMG(),
+            { label: 'Tarih', name: 'date', widget: 'datetime', time_format: false, date_format: 'DD.MM.YYYY', format: 'YYYY-MM-DD', picker_utc: true },
+            { label: 'Başlangıç saati', name: 'start', widget: 'string', hint: 'Örnek: 10:30 (Varşova saati). Geri sayım bu saate göre yapılır.' },
+            { label: 'Bitiş saati', name: 'end', widget: 'string', required: false, hint: 'Örnek: 14:00. Bu saatten sonra blok gizlenir.' },
+            T('Yer', 'place'),
+            { label: '“Join” düğmesinin bağlantısı', name: 'join_url', widget: 'string', required: false, hint: 'Örneğin bir Google Form bağlantısı. Boş bırakılırsa ana kayıt formu açılır.' },
+            T('“Join” düğmesinin yazısı', 'join_label'),
+            { label: '“Learn more” düğmesinin bağlantısı', name: 'more_url', widget: 'string', required: false, hint: 'İsteğe bağlı. Boş bırakılırsa bu düğme görünmez.' }] },
           { label: 'Öğrenme alanları', name: 'areas', widget: 'object', fields: [
             T('Bölüm başlığı', 'title', { hint: HL }),
             { label: 'Kartlar', name: 'items', widget: 'list', summary: '{{fields.title.en}}', fields: [

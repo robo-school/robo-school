@@ -631,3 +631,31 @@ h1.chars.rv{opacity:1;transform:none}
 .why .why-ico{display:block;position:relative;z-index:2;margin:-30px 0 14px;width:max-content}
 .why .why-ico .ico{margin:0;width:58px;height:58px;background:var(--panel);border:1px solid color-mix(in srgb,var(--gold) 45%,transparent);box-shadow:var(--shadow);transition:transform .5s var(--ease)}
 .why .why-card:hover .why-ico .ico{transform:rotate(-8deg) scale(1.08)}
+
+/* ---------- upcoming event (home) ---------- */
+.event-sec{padding-top:10px}
+.event{position:relative;border-radius:28px;overflow:hidden;min-height:480px;display:flex;align-items:flex-end;color:#fff;box-shadow:var(--shadow);isolation:isolate}
+.event>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.04);transition:transform 1.2s var(--ease)}
+.event:hover>img{transform:scale(1.1)}
+.event::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(90deg,rgba(7,11,26,.92) 0%,rgba(7,11,26,.7) 45%,rgba(7,11,26,.1) 80%)}
+.event .in{padding:48px;max-width:740px}
+.event .tag{color:#3ee6ff;border-color:rgba(62,230,255,.35);background:rgba(62,230,255,.08)}
+.event h3{font-size:clamp(32px,5vw,52px);line-height:1.05;margin:14px 0}
+.event h3 .accent{color:#f5b81c}
+.event p{color:#c9d2f0;font-size:17px}
+.event .meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 20px}
+.event .meta span{display:inline-flex;gap:6px;align-items:center;font-size:14px;padding:6px 12px;border-radius:999px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2)}
+.event .meta b{font-weight:500}
+.event .row{display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+.event .cd{display:flex;gap:8px}
+.event .cd:empty{display:none}
+.event .cd div{min-width:58px;padding:8px 6px;border-radius:12px;background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.2);text-align:center}
+.event .cd b{display:block;font:700 22px "Orbitron",sans-serif;font-variant-numeric:tabular-nums}
+.event .cd span{font:600 10px "JetBrains Mono",monospace;letter-spacing:.12em;color:#c9d2f0}
+.event .btn.ghost{color:#fff;border-color:rgba(255,255,255,.35)}
+@media (max-width:760px){
+  .event{min-height:0;padding-top:200px}
+  .event .in{padding:26px}
+  .event::before{background:linear-gradient(0deg,rgba(7,11,26,.96) 45%,rgba(7,11,26,.25))}
+  .event .cd div{min-width:52px}
+}

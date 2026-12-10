@@ -82,6 +82,16 @@ Sitede **Future!** kelimesi renkli görünür. Yıldızlar sitede görünmez.
 
 İletişim sayfasındaki “**OPEN NOW / CLOSED NOW**” (şu an açık / kapalı) göstergesi bu saatlere göre Varşova saatiyle otomatik çalışır.
 
+### Yaklaşan etkinlik (Upcoming event)
+
+**🏠 Ana sayfa → 📅 Yaklaşan etkinlik**: Ana sayfada, üst bölümün hemen altında büyük bir etkinlik afişi gösterir.
+
+1. Fotoğrafı, başlığı, açıklamayı, tarihi, başlangıç ve bitiş saatini, yeri doldurun.
+2. **“Join” düğmesinin bağlantısı**: kayıt için bir Google Form bağlantısı yapıştırın. Boş bırakırsanız ana kayıt formu açılır.
+3. **Ana sayfada göster** seçeneğini açın ve **Publish** ile yayınlayın.
+
+Afişte etkinliğe kalan süre (gün / saat / dakika / saniye) otomatik sayılır. **Bitiş saatinden sonra blok kendiliğinden gizlenir.** Yeni bir etkinlik için aynı alanları değiştirmeniz yeterlidir. Etkinlik yokken **Ana sayfada göster** seçeneğini kapatın.
+
 ## 8. Yayınlama (çok önemli)
 
 Değişiklikler siz **yayınlayana** kadar sitede görünmez.
