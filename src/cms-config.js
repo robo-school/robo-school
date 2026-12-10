@@ -65,7 +65,7 @@ module.exports = {
             { label: 'Fotoğrafın etrafındaki etiketler (en fazla 5)', name: 'orbit', widget: 'list', max: 5, summary: '{{fields.en}}', fields: [
               { label: 'İngilizce (English)', name: 'en', widget: 'string' }, { label: 'Lehçe (Polski)', name: 'pl', widget: 'string' }] }] },
           { label: '📅 Yaklaşan etkinlik', name: 'event', widget: 'object', collapsed: false,
-            hint: 'Ana sayfada, üst bölümün hemen altında görünür. Etkinlik bittikten sonra kendiliğinden gizlenir.', fields: [
+            hint: 'Ana sayfada (“Veliler neden bizi seçiyor” kartlarının altında), Programlar ve Kayıt sayfalarında (“Ready to Start” bölümünün üstünde) görünür. Etkinlik bittikten sonra kendiliğinden gizlenir.', fields: [
             { label: 'Ana sayfada göster', name: 'show', widget: 'boolean', default: false, hint: 'Kapalıysa blok sitede görünmez.' },
             T('Başlık', 'title', { hint: HL }), T('Açıklama', 'text', { long: true }), IMG(),
             { label: 'Tarih', name: 'date', widget: 'datetime', time_format: false, date_format: 'DD.MM.YYYY', format: 'YYYY-MM-DD', picker_utc: true },

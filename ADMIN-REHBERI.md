@@ -84,7 +84,7 @@ Sitede **Future!** kelimesi renkli görünür. Yıldızlar sitede görünmez.
 
 ### Yaklaşan etkinlik (Upcoming event)
 
-**🏠 Ana sayfa → 📅 Yaklaşan etkinlik**: Ana sayfada, üst bölümün hemen altında büyük bir etkinlik afişi gösterir.
+**🏠 Ana sayfa → 📅 Yaklaşan etkinlik**: Büyük bir etkinlik afişi gösterir: ana sayfada “Why Parents Choose” kartlarının altında, **Programs** ve **Enroll** sayfalarında ise “Ready to Start” bölümünün üstünde.
 
 1. Fotoğrafı, başlığı, açıklamayı, tarihi, başlangıç ve bitiş saatini, yeri doldurun.
 2. **“Join” düğmesinin bağlantısı**: kayıt için bir Google Form bağlantısı yapıştırın. Boş bırakırsanız ana kayıt formu açılır.

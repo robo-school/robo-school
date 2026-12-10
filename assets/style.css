@@ -633,7 +633,7 @@ h1.chars.rv{opacity:1;transform:none}
 .why .why-card:hover .why-ico .ico{transform:rotate(-8deg) scale(1.08)}
 
 /* ---------- upcoming event (home) ---------- */
-.event-sec{padding-top:10px}
+.event-sec{padding-top:0}
 .event{position:relative;border-radius:28px;overflow:hidden;min-height:480px;display:flex;align-items:flex-end;color:#fff;box-shadow:var(--shadow);isolation:isolate}
 .event>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transform:scale(1.04);transition:transform 1.2s var(--ease)}
 .event:hover>img{transform:scale(1.1)}

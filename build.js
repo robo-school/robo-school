@@ -276,9 +276,9 @@ const corners = '<span class="corner tl"></span><span class="corner tr"></span><
 
 /* ---------- pages ---------- */
 
-// "Upcoming event" poster block (home). Hidden when show is off; main.js also hides it once the event has ended.
+// "Upcoming event" poster block (home, programs, enroll; content from home.json). Hidden when show is off; main.js also hides it once the event has ended.
 const MON_EN = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'], MON_PL = ['sty','lut','mar','kwi','maj','cze','lip','sie','wrz','paź','lis','gru'];
-function eventBlock(E) {
+function eventBlock(E, own = true) {
   if (!E || !E.show || !E.date) return '';
   const dt = new Date(E.date + 'T12:00:00Z'); if (isNaN(dt)) return '';
   const wd = dt.getUTCDay(), dd = dt.getUTCDate(), mo = dt.getUTCMonth();
@@ -286,9 +286,8 @@ function eventBlock(E) {
   const time = esc([E.start, E.end].filter(Boolean).join('–'));
   const iso = t => `${E.date}T${/^\d{1,2}:\d{2}$/.test(t || '') ? t.padStart(5, '0') : '00:00'}:00`;
   const join = E.join_url ? esc(E.join_url) : formMain, more = esc(E.more_url || '');
-  return `
-<section class="sec tight event-sec" data-event-start="${iso(E.start)}" data-event-end="${iso(E.end || '23:59')}"><div class="wrap">
-  <article class="event rv">
+  const attrs = `data-event-start="${iso(E.start)}" data-event-end="${iso(E.end || '23:59')}"`;
+  const art = `<article class="event rv">
     <img src="${img(E.image, 1600)}" ${altKey(E.title)}>
     <div class="in">
       <span class="tag" data-i18n="ev.tag">// UPCOMING EVENT</span>
@@ -299,8 +298,11 @@ function eventBlock(E) {
         <a class="btn" href="${join}" target="_blank" rel="noopener"${join === formMain || join === formEnroll ? ' data-rs-enrollment="true"' : ''}>${tx('span', E.join_label || { en: 'Join the event', pl: 'Dołącz' })} →</a>
         ${more ? `<a class="btn ghost" href="${more}" data-i18n="ev.more">Learn more</a>` : ''}</div>
     </div>
-  </article>
-</div></section>`;
+  </article>`;
+  return own ? `
+<section class="sec tight event-sec" ${attrs}><div class="wrap">
+  ${art}
+</div></section>` : `<div class="event-sec" style="margin-top:40px" ${attrs}>${art}</div>`;
 }
 const pages = {};
 
@@ -325,7 +327,7 @@ ${(H.hero.orbit || []).slice(0, 5).map((o, i) => `        <div class="pill" styl
   </div>
   <span class="scroll-cue" aria-hidden="true"></span>
 </header>
-${eventBlock(H.event)}
+
 <section class="sec"><div class="wrap">
   ${tx('h2', H.areas.title, 'class="rv"')}
   <div class="areas">
@@ -346,6 +348,7 @@ ${H.why.items.map((w, i) => w.image
     </article>`
     : `    <article class="mod rv${i ? ' d' + i : ''}"><span class="led"></span>${ico(w.icon)}${tx('h3', w.title)}${tx('p', w.text)}</article>`).join('\n')}
   </div>
+  ${eventBlock(H.event, false)}
   <div class="band with-gears rv" style="margin-top:40px">
     ${tx('blockquote', H.quote, 'data-light')}
     <div class="gear-train" role="img" aria-label="Spin the gears" data-i18n-attr="aria-label:fx.gears"></div>
@@ -381,6 +384,7 @@ ${P.steps.items.map((s, i) => { const k = `${PAGE}.step${i}`; PL[k] = `KROK ${i 
 ${P.projects.images.map((p, i) => `    <article class="proj"><div class="ph" style="aspect-ratio:13/8"><img loading="lazy" src="${img(p.image, 900)}" alt="Robo School project ${i + 1}" data-i18n-attr="alt:alt.proj"></div></article>`).join('\n')}
   </div>
 </div></section>
+${eventBlock(C.home.event)}
 ${cta(P.cta, formMain)}`); }
 
 PAGE = 'about'; { const A = C.about, ROBOT = read('src/robot.svg');
@@ -458,6 +462,7 @@ ${list(g)}
 ${grid}
   </div></div>
 </div></section>
+${eventBlock(C.home.event)}
 ${cta(E.cta, formEnroll)}`); }
 
 PAGE = 'contact'; { const K = C.contact, q = encodeURIComponent(S.map_query || S.address).replace(/%20/g, '+');
