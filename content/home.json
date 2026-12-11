@@ -38,13 +38,13 @@
       },
       "date": "2027-01-16",
       "title": {
-        "en": "Robotics *Open Day*",
+        "en": "Robotics *Open Day* ",
         "pl": "Dzień Otwarty *Robotyki*"
       },
       "join_url": "https://forms.gle/31pyi1sLxKV2gjTL7",
       "end": "14:00",
       "image": "/images/gallery-05.jpg",
-      "show": true,
+      "show": false,
       "join_label": {
         "en": "Join the event",
         "pl": "Dołącz"
