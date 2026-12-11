@@ -241,22 +241,57 @@
     render(); setInterval(render, 60000); document.addEventListener('langchange', render);
   }
 
-  /* ---------- upcoming event: countdown, hidden once it has ended ---------- */
-  const evSec = document.querySelector('[data-event-start]');
-  if (evSec) {
-    // event times are Warsaw local time; find the Warsaw UTC offset for that date
-    const warsaw = s => { const t = new Date(s + 'Z'), w = new Date(t.toLocaleString('en-US', { timeZone: 'Europe/Warsaw' })), u = new Date(t.toLocaleString('en-US', { timeZone: 'UTC' })); return t.getTime() - (w - u); };
-    const start = warsaw(evSec.dataset.eventStart), end = warsaw(evSec.dataset.eventEnd), cd = evSec.querySelector('[data-cd]');
-    const tick = () => {
-      const now = Date.now();
-      if (now > end) { evSec.remove(); clearInterval(timer); return; }
-      const s = Math.max(0, Math.floor((start - now) / 1000));
-      if (!s) { cd.innerHTML = ''; return; }
-      const L = js('cd') || ['DAYS', 'HRS', 'MIN', 'SEC'];
-      cd.innerHTML = [s / 86400, s % 86400 / 3600, s % 3600 / 60, s % 60].map((n, i) => `<div><b>${String(Math.floor(n)).padStart(2, '0')}</b><span>${L[i]}</span></div>`).join('');
+  /* ---------- upcoming events: countdown per event, ended events removed, carousel when there are several ---------- */
+  // event times are Warsaw local time; find the Warsaw UTC offset for that date
+  const warsaw = s => { const t = new Date(s + 'Z'), w = new Date(t.toLocaleString('en-US', { timeZone: 'Europe/Warsaw' })), u = new Date(t.toLocaleString('en-US', { timeZone: 'UTC' })); return t.getTime() - (w - u); };
+  document.querySelectorAll('[data-events]').forEach(sec => {
+    const car = sec.querySelector('[data-ev-car]'), track = sec.querySelector('.track'), dots = sec.querySelector('.ev-dots'), count = sec.querySelector('.count');
+    let evs = [...sec.querySelectorAll('.event')].map(el => ({ el, start: warsaw(el.dataset.eventStart), end: warsaw(el.dataset.eventEnd), cd: el.querySelector('[data-cd]') }));
+    let idx = 0, auto = null;
+    const pad = n => String(n).padStart(2, '0');
+    const go = i => {
+      if (!car) return;
+      idx = (i + evs.length) % evs.length;
+      track.style.transform = `translateX(${-idx * 100}%)`;
+      evs.forEach((e, j) => { e.el.inert = j !== idx; e.el.setAttribute('aria-hidden', j !== idx); });
+      count.textContent = `${pad(idx + 1)} / ${pad(evs.length)}`;
+      [...dots.children].forEach((d, j) => d.classList.toggle('on', j === idx));
     };
+    const layout = () => {
+      if (!car) return;
+      const many = evs.length > 1;
+      car.classList.toggle('single', !many); dots.hidden = !many;
+      dots.innerHTML = evs.map((_, j) => `<button type="button" aria-label="${j + 1}"></button>`).join('');
+      go(Math.min(idx, evs.length - 1));
+    };
+    const stop = () => { clearInterval(auto); auto = null; };
+    const tick = () => {
+      const now = Date.now(), before = evs.length;
+      evs = evs.filter(e => now <= e.end || (e.el.remove(), false));
+      if (!evs.length) { sec.remove(); clearInterval(timer); stop(); return; }
+      if (evs.length !== before) layout();
+      const L = js('cd') || ['DAYS', 'HRS', 'MIN', 'SEC'];
+      evs.forEach(e => {
+        const s = Math.max(0, Math.floor((e.start - now) / 1000));
+        e.cd.innerHTML = s ? [s / 86400, s % 86400 / 3600, s % 3600 / 60, s % 60].map((n, i) => `<div><b>${pad(Math.floor(n))}</b><span>${L[i]}</span></div>`).join('') : '';
+      });
+    };
+    if (car) {
+      const user = i => { stop(); go(i); };
+      car.querySelector('.prev').addEventListener('click', () => user(idx - 1));
+      car.querySelector('.next').addEventListener('click', () => user(idx + 1));
+      dots.addEventListener('click', e => { const b = e.target.closest('button'); if (b) user([...dots.children].indexOf(b)); });
+      car.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') user(idx - 1); if (e.key === 'ArrowRight') user(idx + 1); });
+      let x0 = null;
+      car.addEventListener('pointerdown', e => { x0 = e.clientX; });
+      car.addEventListener('pointerup', e => { if (x0 === null) return; const dx = e.clientX - x0; x0 = null; if (Math.abs(dx) > 50) user(idx + (dx < 0 ? 1 : -1)); });
+      if (!reduce) {
+        auto = setInterval(() => { if (!car.matches(':hover, :focus-within') && evs.length > 1) go(idx + 1); }, 7000);
+      }
+      layout();
+    }
     const timer = setInterval(tick, 1000); tick(); document.addEventListener('langchange', tick);
-  }
+  });
 
   /* ---------- lightbox ---------- */
   const tiles = [...document.querySelectorAll('.tile')];

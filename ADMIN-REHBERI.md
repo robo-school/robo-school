@@ -82,15 +82,20 @@ Sitede **Future!** kelimesi renkli görünür. Yıldızlar sitede görünmez.
 
 İletişim sayfasındaki “**OPEN NOW / CLOSED NOW**” (şu an açık / kapalı) göstergesi bu saatlere göre Varşova saatiyle otomatik çalışır.
 
-### Yaklaşan etkinlik (Upcoming event)
+### Yaklaşan etkinlikler (Upcoming events)
 
-**🏠 Ana sayfa → 📅 Yaklaşan etkinlik**: Büyük bir etkinlik afişi gösterir: ana sayfada “Why Parents Choose” kartlarının altında, **Programs** ve **Enroll** sayfalarında ise “Ready to Start” bölümünün üstünde.
+**🏠 Ana sayfa → 📅 Yaklaşan etkinlikler**: Büyük etkinlik afişleri gösterir: ana sayfada “Why Parents Choose” kartlarının altında, **Programs** ve **Enroll** sayfalarında ise “Ready to Start” bölümünün üstünde.
 
-1. Fotoğrafı, başlığı, açıklamayı, tarihi, başlangıç ve bitiş saatini, yeri doldurun.
-2. **“Join” düğmesinin bağlantısı**: kayıt için bir Google Form bağlantısı yapıştırın. Boş bırakırsanız ana kayıt formu açılır.
-3. **Ana sayfada göster** seçeneğini açın ve **Publish** ile yayınlayın.
+1. **Add etkinlik** düğmesine basın (her etkinlik için bir kez).
+2. Fotoğrafı, başlığı, açıklamayı, tarihi, başlangıç ve bitiş saatini, yeri doldurun.
+3. **“Join” düğmesinin bağlantısı**: kayıt için bir Google Form bağlantısı yapıştırın. Boş bırakırsanız ana kayıt formu açılır.
+4. **Sitede göster** seçeneğinin açık olduğundan emin olun ve **Publish** ile yayınlayın.
 
-Afişte etkinliğe kalan süre (gün / saat / dakika / saniye) otomatik sayılır. **Bitiş saatinden sonra blok kendiliğinden gizlenir.** Yeni bir etkinlik için aynı alanları değiştirmeniz yeterlidir. Etkinlik yokken **Ana sayfada göster** seçeneğini kapatın.
+- **Bir** etkinlik varsa tek büyük afiş görünür. **Birden fazla** etkinlik varsa afişler kaydırmalı (carousel) gösterilir: ← → okları, alttaki noktalar, telefonda parmakla kaydırma. Afişler birkaç saniyede bir kendiliğinden değişir.
+- Sıralama otomatiktir: **en yakın tarihli etkinlik önce gelir**. Listedeki sırası önemli değildir.
+- Her afişte etkinliğe kalan süre (gün / saat / dakika / saniye) otomatik sayılır.
+- **Bitiş saatinden sonra etkinlik kendiliğinden gizlenir.** Hiç gelecek etkinlik kalmazsa blok tamamen kaybolur. Eski etkinlikleri isterseniz silebilirsiniz.
+- Bir etkinliği silmeden geçici olarak gizlemek için **Sitede göster** seçeneğini kapatın (taslak olarak kalır).
 
 ## 8. Yayınlama (çok önemli)
 
