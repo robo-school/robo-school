@@ -26,29 +26,29 @@
   },
   "events": [
     {
-      "show": false,
-      "title": {
-        "en": "Robotics *Open Day*",
-        "pl": "Dzień Otwarty *Robotyki*"
+      "start": "10:30",
+      "more_url": "",
+      "place": {
+        "en": "KEN 36, Warsaw",
+        "pl": "KEN 36, Warszawa"
       },
       "text": {
         "en": "Kids aged 10–16 try a real robotics lesson: assemble a robot, program it and race it. Free entry, limited seats.",
         "pl": "Dzieci w wieku 10–16 lat biorą udział w prawdziwej lekcji robotyki: składają robota, programują go i ścigają się nim. Wstęp wolny, liczba miejsc ograniczona."
       },
-      "image": "/images/gallery-05.jpg",
       "date": "2027-01-16",
-      "start": "10:30",
-      "end": "14:00",
-      "place": {
-        "en": "KEN 36, Warsaw",
-        "pl": "KEN 36, Warszawa"
+      "title": {
+        "en": "Robotics *Open Day*",
+        "pl": "Dzień Otwarty *Robotyki*"
       },
       "join_url": "https://forms.gle/31pyi1sLxKV2gjTL7",
+      "end": "14:00",
+      "image": "/images/gallery-05.jpg",
+      "show": true,
       "join_label": {
         "en": "Join the event",
         "pl": "Dołącz"
-      },
-      "more_url": ""
+      }
     }
   ],
   "areas": {
