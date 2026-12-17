@@ -29,25 +29,25 @@
       "start": "10:30",
       "more_url": "",
       "place": {
-        "en": "KEN 36, Warsaw",
-        "pl": "KEN 36, Warszawa"
+        "en": "Al. KEN 36/ Local 131, Warsaw (Metro Natolin)",
+        "pl": "Al. KEN 36/ Lokal 131, Warszawa (Metro Natolin)"
       },
       "text": {
-        "en": "Kids aged 10–16 try a real robotics lesson: assemble a robot, program it and race it. Free entry, limited seats.",
-        "pl": "Dzieci w wieku 10–16 lat biorą udział w prawdziwej lekcji robotyki: składają robota, programują go i ścigają się nim. Wstęp wolny, liczba miejsc ograniczona."
+        "en": "Discover how Arduino, sensors and servo motors work, assemble an Otto Robot using 3D-printed parts, upload a ready-made program and watch your robot come to life!\n\nNo experience required. Limited places available.",
+        "pl": "Poznaj działanie Arduino, czujników i serwomechanizmów, złóż robota Otto z elementów wydrukowanych w 3D, wgraj gotowy program i zobacz, jak Twój robot ożywa!\n\nNie jest wymagane wcześniejsze doświadczenie.  Liczba miejsc jest ograniczona."
       },
-      "date": "2027-01-16",
+      "date": "2027-01-09",
       "title": {
-        "en": "Robotics *Open Day* ",
-        "pl": "Dzień Otwarty *Robotyki*"
+        "en": "Build Your First *Otto Robot!*",
+        "pl": "Zbuduj swojego pierwszego *robota Otto!*"
       },
       "join_url": "https://forms.gle/31pyi1sLxKV2gjTL7",
       "end": "14:00",
-      "image": "/images/gallery-05.jpg",
-      "show": false,
+      "image": "/images/burnt-orange-robot-in-neutral-light.png",
+      "show": true,
       "join_label": {
-        "en": "Join the event",
-        "pl": "Dołącz"
+        "en": "Book a Free Trial",
+        "pl": "Bezpłatna lekcja próbna"
       }
     }
   ],
