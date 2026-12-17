@@ -29,8 +29,8 @@
       "start": "10:30",
       "more_url": "",
       "place": {
-        "en": "Al. KEN 36/ Local 131, Warsaw (Metro Natolin)",
-        "pl": "Al. KEN 36/ Lokal 131, Warszawa (Metro Natolin)"
+        "en": "Robo School",
+        "pl": "Robo School"
       },
       "text": {
         "en": "Discover how Arduino, sensors and servo motors work, assemble an Otto Robot using 3D-printed parts, upload a ready-made program and watch your robot come to life!\n\nNo experience required. Limited places available.",
@@ -42,7 +42,7 @@
         "pl": "Zbuduj swojego pierwszego *robota Otto!*"
       },
       "join_url": "https://forms.gle/31pyi1sLxKV2gjTL7",
-      "end": "14:00",
+      "end": "12:00",
       "image": "/images/burnt-orange-robot-in-neutral-light.png",
       "show": true,
       "join_label": {
