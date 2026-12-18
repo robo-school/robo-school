@@ -12,25 +12,25 @@
   "hours": [
     {
       "day": "Monday",
-      "open": "15:00",
+      "open": "17:00",
       "close": "19:00",
       "closed": false
     },
     {
       "day": "Tuesday",
-      "open": "15:00",
+      "open": "17:00",
       "close": "19:00",
       "closed": false
     },
     {
       "day": "Wednesday",
-      "open": "15:00",
+      "open": "17:00",
       "close": "19:00",
       "closed": false
     },
     {
       "day": "Thursday",
-      "open": "15:00",
+      "open": "17:00",
       "close": "19:00",
       "closed": false
     },
@@ -38,7 +38,7 @@
       "day": "Friday",
       "open": "15:00",
       "close": "19:00",
-      "closed": false
+      "closed": true
     },
     {
       "day": "Saturday",
