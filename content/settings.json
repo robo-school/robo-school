@@ -38,13 +38,13 @@
       "day": "Friday",
       "open": "15:00",
       "close": "19:00",
-      "closed": true
+      "closed": false
     },
     {
       "day": "Saturday",
       "open": "10:30",
       "close": "14:00",
-      "closed": false
+      "closed": true
     },
     {
       "day": "Sunday",
