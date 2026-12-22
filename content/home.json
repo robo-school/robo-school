@@ -57,8 +57,8 @@
         "pl": "Robo School"
       },
       "text": {
-        "en": "\n5 Days. 10 Hours. 4 Amazing Projects.\nFrom building smart devices to training AI and programming a dancing robot! Discover Arduino, sensors, servo motors, coding and 3D printing through exciting hands-on projects. Give your child the opportunity to become a technology creator. No experience required. 750 zł for the full program. All materials included!",
-        "pl": "5 dni. 10 godzin. 4 niesamowite projekty.\nOd budowania inteligentnych urządzeń po trenowanie AI i programowanie tańczącego robota! Odkryj świat Arduino, czujników, serwomotorów, programowania i druku 3D poprzez fascynujące projekty. Daj swojemu dziecku szansę zostać twórcą technologii. Bez wcześniejszego doświadczenia. 750 zł za cały program. Wszystkie materiały w cenie!"
+        "en": "\n5 Days. 10 Hours. 4 Amazing Projects.\nBuild a Smart Traffic Light and a Smart Trash Bin, train AI to play Rock, Paper, Scissors and program a dancing OTTO Robot! Explore Arduino, sensors, servo motors, coding and 3D printing through hands-on activities. No experience required. 750 zł for the full program. All materials included! Give your child the opportunity to become a technology creator!",
+        "pl": "5 dni. 10 godzin. 4 niesamowite projekty.\nZbuduj inteligentną sygnalizację świetlną i bezdotykowy kosz na śmieci, naucz sztuczną inteligencję grać w papier, kamień, nożyce i zaprogramuj tańczącego robota OTTO! Odkryj świat Arduino, czujników, serwomotorów, programowania i druku 3D podczas praktycznych zajęć. Nie wymagamy wcześniejszego doświadczenia. 750 zł za cały program. Wszystkie materiały w cenie! Daj swojemu dziecku szansę zostać twórcą technologii!"
       },
       "date": "2027-02-01",
       "title": {
@@ -67,7 +67,7 @@
       },
       "join_url": "https://forms.gle/31pyi1sLxKV2gjTL7",
       "end": "11:30",
-      "image": "/images/warsaw-winter-robotics-workshop.png",
+      "image": "/images/winter-makerspace-robotics-workshop.png",
       "show": true,
       "join_label": {
         "en": "Register for Winter Camp",
