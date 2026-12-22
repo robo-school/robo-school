@@ -26,6 +26,30 @@
   },
   "events": [
     {
+      "start": "09:30",
+      "place": {
+        "en": "Robo School",
+        "pl": "Robo School"
+      },
+      "text": {
+        "en": "\n5 Days. 10 Hours. 4 Amazing Projects.\nBuild a Smart Traffic Light and a Smart Trash Bin, train AI to play Rock, Paper, Scissors and program a dancing OTTO Robot! Explore Arduino, sensors, servo motors, coding and 3D printing through hands-on activities. No experience required. 750 zł for the full program. All materials included! Give your child the opportunity to become a technology creator!",
+        "pl": "5 dni. 10 godzin. 4 niesamowite projekty.\nZbuduj inteligentną sygnalizację świetlną i bezdotykowy kosz na śmieci, naucz sztuczną inteligencję grać w papier, kamień, nożyce i zaprogramuj tańczącego robota OTTO! Odkryj świat Arduino, czujników, serwomotorów, programowania i druku 3D podczas praktycznych zajęć. Nie wymagamy wcześniejszego doświadczenia. 750 zł za cały program. Wszystkie materiały w cenie! Daj swojemu dziecku szansę zostać twórcą technologii!"
+      },
+      "date": "2027-02-01",
+      "title": {
+        "en": "Winter *Tech Camp* 2027 - Turn Screen Time into Creation Time!",
+        "pl": "Winter *Tech Camp* 2027 - Zamień czas przed ekranem w czas tworzenia!"
+      },
+      "join_url": "https://forms.gle/31pyi1sLxKV2gjTL7",
+      "end": "11:30",
+      "image": "/images/winter-makerspace-robotics-workshop.png",
+      "show": true,
+      "join_label": {
+        "en": "Register for Winter Camp",
+        "pl": "Zapisz dziecko na Winter Camp"
+      }
+    },
+    {
       "start": "10:30",
       "more_url": "",
       "place": {
@@ -48,30 +72,6 @@
       "join_label": {
         "en": "Book a Free Trial",
         "pl": "Bezpłatna lekcja próbna"
-      }
-    },
-    {
-      "start": "09:30",
-      "place": {
-        "en": "Robo School",
-        "pl": "Robo School"
-      },
-      "text": {
-        "en": "\n5 Days. 10 Hours. 4 Amazing Projects.\nBuild a Smart Traffic Light and a Smart Trash Bin, train AI to play Rock, Paper, Scissors and program a dancing OTTO Robot! Explore Arduino, sensors, servo motors, coding and 3D printing through hands-on activities. No experience required. 750 zł for the full program. All materials included! Give your child the opportunity to become a technology creator!",
-        "pl": "5 dni. 10 godzin. 4 niesamowite projekty.\nZbuduj inteligentną sygnalizację świetlną i bezdotykowy kosz na śmieci, naucz sztuczną inteligencję grać w papier, kamień, nożyce i zaprogramuj tańczącego robota OTTO! Odkryj świat Arduino, czujników, serwomotorów, programowania i druku 3D podczas praktycznych zajęć. Nie wymagamy wcześniejszego doświadczenia. 750 zł za cały program. Wszystkie materiały w cenie! Daj swojemu dziecku szansę zostać twórcą technologii!"
-      },
-      "date": "2027-02-01",
-      "title": {
-        "en": "Winter *Tech Camp* 2027 - Turn Screen Time into Creation Time!",
-        "pl": "Winter *Tech Camp* 2027 - Zamień czas przed ekranem w czas tworzenia!"
-      },
-      "join_url": "https://forms.gle/31pyi1sLxKV2gjTL7",
-      "end": "11:30",
-      "image": "/images/winter-makerspace-robotics-workshop.png",
-      "show": true,
-      "join_label": {
-        "en": "Register for Winter Camp",
-        "pl": "Zapisz dziecko na Winter Camp"
       }
     }
   ],
