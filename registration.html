@@ -1,5 +1,10 @@
 <!doctype html><html lang="pl"><meta charset=utf-8><meta name=viewport content="width=device-width, initial-scale=1"><title>Robo School · Zapisy / Registration</title>
+<!-- rs-consent -->
 <style>
+#rs-cookie-banner{max-height:85vh;overflow:auto}
+#rs-cookie-banner button{width:auto;min-width:100px}
+#rs-cookie-banner a{color:#ffbf22}
+
 *{box-sizing:border-box}html[lang=pl] span[lang=en],html[lang=en] span[lang=pl],[hidden]{display:none!important}
 body{margin:0;background:#eff4fa;color:#092c56;font:16px/1.48 system-ui}main{max-width:800px;margin:3vw auto;padding:0 12px}
 header{background:#072b55;color:white;padding:clamp(20px,4vw,36px);border-radius:22px 22px 0 0;background-image:radial-gradient(#ffffff15 1px,transparent 1px);background-size:16px 16px}
@@ -140,7 +145,16 @@ f.onsubmit=async e=>{
  }
  f.hidden=true;lang.hidden=true;const d=$('#done');d.hidden=false;d.textContent=demo?tr('Test zakończony. Nie wysłano danych.','Test complete. No data sent.'):tr('Dziękujemy za zgłoszenie! Skontaktujemy się w ciągu 2–3 dni roboczych, aby omówić kolejne kroki i potwierdzić dostępność miejsc.','Thank you for applying! We’ll contact you within 2–3 business days to discuss next steps and confirm availability.');
  d.focus();scrollTo(0,0);
- if(!demo&&catalogData.ads&&window.roboAdsConsent===true&&typeof window.gtag==='function')window.gtag('event','conversion',{send_to:catalogData.ads,transaction_id:uid});
+ if (!demo && window.rsAdsAllowed === true && typeof window.gtag === 'function'
+     && typeof catalogData.ads === 'string' && /^AW-18617558292\/[A-Za-z0-9_-]+$/.test(catalogData.ads.trim())) {
+   try {
+     const consent = localStorage.getItem('rs-cookie-consent-v2');
+     if (['all','ads'].includes(consent) && !sessionStorage.getItem('rs-sent-'+uid)) {
+       window.gtag('event','conversion',{send_to:catalogData.ads.trim(),transaction_id:uid});
+       sessionStorage.setItem('rs-sent-'+uid,'1');
+     }
+   } catch (_) { /* Measurement must never interrupt registration. */ }
+ }
 };
 async function start(){
  lang.disabled=true;prev.hidden=true;err.textContent='Ładowanie / Loading…';

@@ -60,10 +60,7 @@ const btnEnroll = href => `<a class="btn" href="${href}" target="_blank" rel="no
 
 /* ---------- page shell ---------- */
 const FAVICON = 'data:image/svg+xml,' + encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="378 434 152 152"><g fill="#FFB800"><circle cx="454" cy="510" r="43" fill="none" stroke="#FFB800" stroke-width="22"/>${Array.from({length:8},(_,i)=>`<rect x="443" y="440" width="22" height="22" rx="3" transform="rotate(${i*45} 454 510)"/>`).join('')}</g></svg>`);
-const shell = (page, title, desc, body) => `<!doctype html>
-<html lang="en" data-theme="dark">
-<head>
-<!-- Google Consent Mode V2 -->
+const consentMarkup = `<!-- Google Consent Mode V2 -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){dataLayer.push(arguments);}
@@ -88,18 +85,12 @@ const shell = (page, title, desc, body) => `<!doctype html>
     });
     gtag('js', new Date());
     if (analytics) gtag('config', 'G-DZCDKW61TY');
-    if (ads) gtag('config', 'AW-18617558292', {allow_ad_personalization_signals:false});
+    if (ads) gtag('config', 'AW-18617558292', {allow_ad_personalization_signals:false,allow_enhanced_conversions:false});
     var script = document.createElement('script');
     script.async = true;
     script.src = 'https://www.googletagmanager.com/gtag/js?id=' + (analytics ? 'G-DZCDKW61TY' : 'AW-18617558292');
     document.head.appendChild(script);
   };
-  document.addEventListener('click', function(event){
-    var link = event.target.closest && event.target.closest('a[data-rs-enrollment="true"]');
-    if (link && window.rsAdsAllowed === true) {
-      gtag('event', 'conversion', {send_to:'AW-18617558292/tK-RCMjwxcgdEJTKxa1F'});
-    }
-  });
 </script>
 <!-- Robo School Cookie Consent -->
 <script>
@@ -168,8 +159,8 @@ const shell = (page, title, desc, body) => `<!doctype html>
         'We respect your privacy';
 
       document.getElementById('rs-cookie-text').textContent =
-        pl ? 'Za Twoją zgodą używamy Google Analytics do analizy ruchu oraz Google Ads do pomiaru skuteczności reklam (kliknięcia w formularz zapisów). Dane mogą być przekazywane Google. Nie włączamy personalizacji reklam. Możesz wybrać cele, odmówić lub zmienić decyzję w ustawieniach plików cookie. Szczegóły: ' :
-        'With your permission, we use Google Analytics to measure website traffic and Google Ads to measure ad effectiveness (clicks to the enrollment form). Data may be shared with Google. We do not enable ad personalization. You can choose purposes, decline or change your choice in Cookie Settings. Details: ';
+        pl ? 'Za Twoją zgodą używamy Google Analytics do analizy ruchu oraz Google Ads do pomiaru skuteczności reklam (potwierdzone wysłanie formularza zapisów). Dane mogą być przekazywane Google. Nie włączamy personalizacji reklam. Możesz wybrać cele, odmówić lub zmienić decyzję w ustawieniach plików cookie. Szczegóły: ' :
+        'With your permission, we use Google Analytics to measure website traffic and Google Ads to measure ad effectiveness (successful registration form submissions). Data may be shared with Google. We do not enable ad personalization. You can choose purposes, decline or change your choice in Cookie Settings. Details: ';
 
       var details = document.createElement('a');
       details.href = 'https://policies.google.com/technologies/partner-sites';
@@ -242,6 +233,11 @@ const shell = (page, title, desc, body) => `<!doctype html>
   });
 })();
 </script>
+`;
+const shell = (page, title, desc, body) => `<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+${consentMarkup}
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${esc(title)}</title>
@@ -588,3 +584,8 @@ window.__route=route;addEventListener('hashchange',function(){route(false)});rou
   fs.rmSync(tmp, { recursive: true, force: true });
   console.log(`Preview → Robo-School-preview.html (${(file.length / 1048576).toFixed(1)} MB, works offline except fonts & map)`);
 }
+
+// Use the same consent controls for direct visits to the standalone form.
+const formSource = read('registration.html');
+if (!formSource.includes('<!-- rs-consent -->')) throw Error('Missing registration consent marker');
+fs.writeFileSync(path.join(OUT,'registration.html'), formSource.replace('<!-- rs-consent -->', () => consentMarkup));
