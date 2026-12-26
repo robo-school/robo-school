@@ -1,6 +1,6 @@
 # Netlify: build the site from content/*.json on every change made in the admin panel
 [build]
-  command = "node build.js && cp registration.html dist/registration.html"
+    command = "node build.js && cp registration.html privacy.html dist/"
   publish = "dist"
 
 [build.environment]
